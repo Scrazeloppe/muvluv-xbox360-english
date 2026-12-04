@@ -1,4 +1,11 @@
-# Muv-Luv (Xbox 360) — English patch
+
+<p align="center">
+  <img width="64" height="64" alt="Muv-Luv icon" src="https://github.com/user-attachments/assets/4de2f751-9578-4698-aec2-9e042d075133" />
+</p>
+
+
+
+# Muv-Luv (Xbox 360) — English Patch
 
 An English translation patch for the Japanese-only Xbox 360 release of
 **Muv-Luv**, built from the official 2016 Steam English
@@ -6,6 +13,30 @@ release. Tested in Xenia Canary and on an RGH Xbox 360.
 
 This repository holds no game files. The builder reads your own copies of the
 360 game and the Steam release and writes the English game from them.
+
+## Example Screenshots
+
+<p align="center">
+  <img width="100%" alt="Title screen" src="https://github.com/user-attachments/assets/bdac1a5b-69cf-40c2-826c-d036da4fe533" />
+</p>
+
+<p align="center">
+  <img width="49%" alt="Screenshot 2" src="https://github.com/user-attachments/assets/5e1d7482-011e-466a-bf9e-938834e1d630" />
+  <img width="49%" alt="Screenshot 3" src="https://github.com/user-attachments/assets/aebad546-36b2-4015-9bf9-35af4f570be6" />
+</p>
+
+<p align="center">
+  <img width="49%" alt="Screenshot 4" src="https://github.com/user-attachments/assets/7f806903-49da-4d58-81e2-a8ea5920e543" />
+  <img width="49%" alt="Screenshot 5" src="https://github.com/user-attachments/assets/447bc397-607c-40e5-9d1a-77cf3c8e7fd9" />
+</p>
+
+<p align="center">
+  <img width="49%" alt="Screenshot 6" src="https://github.com/user-attachments/assets/6dec3e47-a6bf-4d69-a0eb-c66922020843" />
+  <img width="49%" alt="Screenshot 7" src="https://github.com/user-attachments/assets/2b0b34aa-21f1-40f4-8e49-471d95e9f601" />
+</p>
+
+
+
 
 ## What the patch does
 
