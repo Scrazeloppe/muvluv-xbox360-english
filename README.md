@@ -79,8 +79,8 @@ Your game files are only read, never changed: the build is written to a new
 
 ## How to Install
 
-Download the zip from the releases section, unzip it anywhere you'd like.
-Double-click `Build English.bat`, pick the 360 game and the Steam folder, and
+* Download the zip from the releases section, unzip it anywhere you'd like.
+* Double-click `Build English.bat`, pick the 360 game and the Steam folder, and
 press Build. It takes a few minutes. The result is a `Muv-Luv English` folder, or
 with the tick box a `Muv-Luv English.iso` disc image for use with iso2god (iso2god not provided).
 
