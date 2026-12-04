@@ -1,0 +1,89 @@
+# Muv-Luv (Xbox 360) — English patch
+
+An English translation patch for the Japanese-only Xbox 360 release of
+**Muv-Luv**, built from the official 2016 Steam English
+release. Tested in Xenia Canary and on an RGH Xbox 360.
+
+This repository holds no game files. The builder reads your own copies of the
+360 game and the Steam release and writes the English game from them.
+
+## What the patch does
+
+| Area | Status |
+| --- | --- |
+| Story text (≈60,000 lines) | Steam's English script inserted where every Japanese dialogue used to be. |
+| Line breaking | The executable had to be remade in order to word wrap the English letters correctly. |
+| Dialogue choices (222) | Steam English dialogue choices replace every Japanese dialogue choice.|
+| Menu / system messages | Save, load, storage-device and confirmation messages translated to English as these have no Steam equivalent.  |
+| Menu art | Title menu, options, save/load, pause menu, Clear List, gallery, backlog and Music page have English brought over from the corresponding Steam menus|
+| CGs | Steam's English CGs brought over |
+| Speaker colours | Each character's lines had to be added to the colour table again as English names weren't originally on it. |
+| Font | Same font as Steam.|
+| Movies | The three cockpit instruction clips replaced by Steam's English versions (decoded from your Steam copy, encoded as WMV9) |
+| Achievements | Achievements, the game's name and rich presence in English all working on Xbox 360. |
+
+## Saves survive patch updates
+
+Every record and edited image is placed where `data/x360_layout.lock.json` says, with room reserved for later edits, so saves
+made on one release load on the next (see `x360/x360_layout.py` and
+[docs/x360_save_compat.md](docs/x360_save_compat.md)). An edit that
+outgrows its room stops the build; `--update-lock` accepts it on purpose
+(saves standing in the moved objects will not load) and rewrites the lock.
+
+Your game files are only read, never changed: the build is written to a new
+`Muv-Luv English` folder.
+
+## Requirements
+
+* Windows and Python 3.10+ (`Build English.bat` offers to install Python if it is missing) with the
+  packages in `requirements-x360.txt` (the .bat installs them)
+* A soft or hard modded Xbox 360 that can run unsigned code. (RGH, JTAG, BadUpdate, Peer Pressure)
+* The Xbox 360 game: its disc image (`.iso`) or the whole extracted game folder
+  (the builder patches `default.xex` and `game\muvluv13.rio`, `.rio.002`, `.ici`,
+  `.rfr`, and copies the rest). It checks them against the Japanese release
+  (title ID 465607E5, sha256).
+* The Steam release of Muv-Luv (source of the English text, colours, art and movies)
+* Windows' own WMV encoder, for the movies (part of Windows; "N" editions need the
+  Media Feature Pack). Without it the build keeps the three Japanese clips instead.
+
+## How to Install
+
+Double-click `Build English.bat`, pick the 360 game and the Steam folder, and
+press Build. It takes a few minutes. The result is a `Muv-Luv English` folder, or
+with the tick box a `Muv-Luv English.iso` disc image for use with iso2god (iso2god not provided).
+
+## Repository layout
+
+| Folder | Contents |
+| --- | --- |
+| `x360/` | The port's scripts (they can be run from any folder; `x360/repo.py` finds the others), listed in [x360/README.md](x360/README.md) |
+| `data/` | Their own data: text tables by place and checksum, the layout lock, image tables ([data/README.md](data/README.md)) |
+| `rUGP/` | AgeReVerse's rUGP archive readers and image codec (MIT), used by the scripts |
+| `docs/` | Notes on how saves refer to the game data and on the executable's text engine |
+| `output/` | Build work folder: exports and caches (not tracked; every build regenerates it) |
+
+## Installing on the Xbox 360
+
+Copy the `Muv-Luv English` folder to the console and run its `default.xex`. A
+modified console (RGH/JTAG/Softmods) is required because the executable is no longer
+signed.
+
+For a disc image (.iso), convert `Muv-Luv English.iso` with iso2god and copy the
+folder it makes to your Xbox 360.
+
+A profile that already played the Japanese game keeps its own copy of the
+achievement text, so it may still show the Japanese; a profile new to the game
+gets the English.
+It is recommended to start with a fresh profile of the game, simply delete Muv-Luv from the Xbox profile.
+
+## Credits
+
+* Script extraction uses AgeReVerse's rUGP readers (Yi Shen / RepressedAlliance, MIT),
+  which are ported from GARbro (morkt, MIT). AgeReVerse's code is in `rUGP/`;
+  its licence is in `LICENSE`, next to this project's own. The movie decoder (in `x360/x360_movies.py`) is a Python
+  port of AgeReVerse's C CRsi codec.
+* Research reference: muvluv-voice-tools (KaramachiA217).
+* Disc images are read by our own XDVDFS reader (`x360/x360_disc.py`).
+  extract-xiso (in XboxDev) served as the format reference; none of its code
+  is included.
+* English text, colours, art and movies: the official Steam release of Muv-Luv.

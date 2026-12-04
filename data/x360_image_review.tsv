@@ -1,0 +1,31 @@
+x360	steam	decision	note
+a_038615F5_1280x1920.png	u_0239F21E_1280x1920.png	reject	no text
+a_0040B9EF_1280x750.png	s_0331B06A_1280x750.png	reject	Japanese on Steam too; logo
+a_00439C61_1280x800.png	s_0333EDF4_1280x800.png	reject	logo
+a_0044CCBD_1280x750.png	s_15372888_1280x750.png	reject	title art / logo
+a_00B05437_1280x750.png	s_157EDBC4_1280x750.png	reject	title menu (menu module handles it)
+a_0B4A78D7_1280x750.png	s_16B78FE0_1280x750.png	reject	Steam draws this text separately (x360_music.py)
+a_0B52082B_320x48.png	s_35582116_320x48.png	reject	Music page song button; Steam has a separate title image (x360_music.py)
+b_27DB3277_1280x750.png	t_2BFFE798_1280x750.png	reject	copyright line, Steam-specific
+b_0C46FF73_1024x600.png	s_031B8D82_1024x600.png	accept	map
+a_004411BF_1920x1200.png	s_03344D24_1280x800.png	reject	logo
+a_00BA86E7_1280x750.png	s_157EDBC4_1280x750.png	reject	title menu (menu module handles it)
+a_01F66D2B_511x166.png	s_165F8B08_511x166.png	reject	empty UI frame
+a_01F6EC57_511x166.png	s_165F8B08_511x166.png	reject	empty UI frame
+a_01F76B79_511x166.png	s_165F8B08_511x166.png	reject	empty UI frame
+a_01F7EA9B_511x166.png	s_165F8B08_511x166.png	reject	empty UI frame
+a_01F869BD_511x166.png	s_165F8B08_511x166.png	reject	empty UI frame
+a_01F8E8DF_511x166.png	s_165F8B08_511x166.png	reject	empty UI frame
+a_0B50DFA5_320x48.png	s_35582116_320x48.png	reject	Music page song button; Steam has a separate title image (x360_music.py)
+a_0B50F5B5_320x48.png	s_35582116_320x48.png	reject	Music page song button; Steam has a separate title image (x360_music.py)
+a_0B51BE19_320x48.png	s_35582116_320x48.png	reject	Music page song button; Steam has a separate title image (x360_music.py)
+a_0B51D227_320x48.png	s_35582116_320x48.png	reject	Music page song button; Steam has a separate title image (x360_music.py)
+a_0B523095_320x48.png	s_35582116_320x48.png	reject	Music page song button; Steam has a separate title image (x360_music.py)
+a_0B5242D1_320x48.png	s_35582116_320x48.png	reject	Music page song button; Steam has a separate title image (x360_music.py)
+a_0B525441_320x48.png	s_35582116_320x48.png	reject	Music page song button; Steam has a separate title image (x360_music.py)
+a_0B52D74D_320x48.png	s_35582116_320x48.png	reject	Music page song button; Steam has a separate title image (x360_music.py)
+a_0B532591_320x48.png	s_35582116_320x48.png	reject	Music page song button; Steam has a separate title image (x360_music.py)
+a_0B5381C3_320x48.png	s_35582116_320x48.png	reject	Music page song button; Steam has a separate title image (x360_music.py)
+a_0B56D143_296x200.png	s_38EE43D0_288x200.png	reject	empty frame
+a_361C0253_1280x750.png	s_63B7D328_1280x750.png	reject	copyright line, Steam-specific
+b_03B37297_1024x600.png	s_0170443C_1024x600.png	accept	BETA chart
